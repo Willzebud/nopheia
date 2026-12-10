@@ -16,6 +16,8 @@ export const metadata: Metadata = {
   title: "Nopheïa | Drainage Lymphatique – Aubagne & Aix en Provence",
   description:
     "Nopheïa vous propose le massage GAD® : une méthode drainante, anticellulite pour lisser la peau, redessiner la silhouette et relancer la circulation. À Aubagne et Mimet - Aix-en-Provence.",
+  // URL canonique de l'accueil ; chaque page la redéfinit dans son layout.
+  alternates: { canonical: "https://nopheia.fr/" },
 };
 
 export default function RootLayout({
@@ -27,8 +29,7 @@ export default function RootLayout({
         {/* Favicon */}
         <link rel="icon" href="/images/LogoGoogle.png" type="image/png" />
 
-        {/* Canonical & SEO */}
-        <link rel="canonical" href="https://nopheia.fr/" />
+        {/* SEO (canonical : voir metadata.alternates) */}
         <link rel="image_src" href="https://nopheia.fr/images/LogoGoogle.png" />
         <meta
           property="og:image"
